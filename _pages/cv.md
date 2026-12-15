@@ -24,7 +24,7 @@ Relevant courses: Cognition, Computational Neuroscience, Neuronetworks, Behaviou
 <h3 class="card-title font-weight-medium">Honours & Awards</h3>
 <div markdown="1">
 
-- [Best Library Dissertation]({{ '/projects/' | relative_url }}#culture-theory-of-mind) (2026)
+- [Best Library Dissertation in Final Honour School of Experimental Psychology]({{ '/projects/' | relative_url }}#culture-theory-of-mind) (2026)
 - Pembroke College Academic Scholar (2024, 2025, 2026)
 - Rokos Internship Award (2026)
 - Pembroke Art Travel Fund (2025)
