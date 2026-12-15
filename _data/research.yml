@@ -1,0 +1,80 @@
+- title: 'Learning to Defer: Human–AI Collaboration and Visual Categorisation'
+  url: /projects/learning-to-defer/
+  category: Independent Research
+  date: Aug 2026 – Present
+  role: Master’s Research Project
+  lab: Attention and Cognitive Control Lab, University of Oxford
+  supervisor: Professor Nick Yeung
+  summary: Learning-to-defer systems change the distribution of tasks that humans
+    encounter. My research investigates how selective exposure near category boundaries
+    influences visual categorisation, including learning, spillover effects and potential
+    deskilling from reduced exposure. I have reviewed the literature, formulated research
+    questions and developed the experimental design and stimuli. Planned work includes
+    experimental programming, contributing to the AI model implementation and behavioural
+    data analysis.
+- title: Reconstructing Our Own and Others’ Decisions
+  url: /projects/reconstructing-decisions/
+  category: Independent Research
+  date: Aug 2026 – Present
+  role: Independent Research Project
+  lab: Oxford Self-Modelling Group, University of Oxford
+  supervisor: Dr Matan Mazor
+  summary: This project asks whether newly acquired information biases memory for
+    our own and others’ decisions differently. I developed a gamified online experiment
+    in jsPsych incorporating mouse-movement tracking and replay of previously recorded
+    behaviour. I adapted an automated R analysis pipeline and collected pilot data
+    from 20 participants. Further data collection is planned.
+- title: Culture and the Development of Theory of Mind
+  url: /projects/culture-theory-of-mind/
+  category: Independent Research
+  date: '2026'
+  role: Library Dissertation
+  lab: University of Oxford
+  supervisor: ''
+  summary: My library dissertation examines how culture influences the order and timing
+    of Theory of Mind development. It received the Best Library Dissertation award
+    in the Final Honour School of Experimental Psychology and the Honour School of
+    Psychology, Philosophy and Linguistics (2026).
+- title: The Multidimensional Experience of Web Browsing
+  url: /projects/web-browsing/
+  category: Research Experience
+  date: Apr & Jun–Jul 2026
+  role: Research Assistant
+  lab: Human Information Processing Lab, University of Oxford
+  supervisor: Professor Christopher Summerfield
+  summary: I recruited participants and collected behavioural and eye-tracking data
+    from around 100 participants. I adapted Python preprocessing scripts, developed
+    a control-trial preprocessing script and conducted exploratory PCA in R to compare
+    component structures and loadings across participant groups. Manuscript in preparation.
+- title: Theory of Mind for Autonomous Driving
+  url: /projects/autonomous-driving/
+  category: Research Experience
+  date: Jul–Aug 2025
+  role: Research Assistant
+  lab: Autonomous Intelligence Lab, Westlake University
+  supervisor: Professor Kaicheng Yu
+  summary: I reviewed existing Theory of Mind benchmarks and designed a preliminary
+    benchmark for autonomous driving models. I annotated 10 complex nuScenes mini
+    scenes, constructed first- and second-order Theory of Mind questions, and implemented
+    a Python script to automate benchmark execution.
+- title: Emotion Representation and Helping Behaviour
+  url: /projects/social-cognition/
+  category: Research Experience
+  date: Apr–Jun 2025
+  role: Research Intern
+  lab: Social Foundation Lab, University of Oxford
+  supervisor: Professor Robert Hepach
+  summary: I assisted with coding and preprocessing emotion drawings from over 50
+    participants and gained experience with VR-based data collection methods for investigating
+    helping behaviour in children aged 5–8.
+- title: Agent and Patient Planning in Sentence Production
+  url: /projects/sentence-planning/
+  category: Research Experience
+  date: May–Jul 2024
+  role: Research Intern
+  lab: Psycholinguistic Lab, University of Oxford
+  supervisor: Professor Colin Phillips
+  summary: Working with a team of eight, I helped formulate a research question and
+    design and program a picture-word interference experiment in PCIbex. We used Mandarin
+    quantifier–number planning as a proof of concept and conducted a pilot study with
+    24 participants.
