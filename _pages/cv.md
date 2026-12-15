@@ -85,7 +85,9 @@ English and Chinese (bilingual); Spanish (beginner).
 <h3 class="card-title font-weight-medium">Interests</h3>
 <div markdown="1">
 
-Pembroke College W4 rowing; ocarina and drums with the Oxford Chinese Orchestra.
+Pembroke College W4 rowing team;
+President, Ocarina and drums with the Oxford Chinese Orchestra;
+Photography: https://www.instagram.com/shuhans_cam/ 
 
 </div>
 </div>
